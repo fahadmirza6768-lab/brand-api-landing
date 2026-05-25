@@ -1,0 +1,147 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "BrandApi",
+  "colors": {
+    "primary": "#6366F1",
+    "light": "#818CF8",
+    "dark": "#4F46E5"
+  },
+  "favicon": "/docs/logo.png",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "docs/introduction",
+              "docs/get-started",
+              "docs/quickstart",
+              "docs/logo-fair-use",
+              "docs/changelog"
+            ]
+          },
+          {
+            "group": "Brand API",
+            "pages": [
+              "docs/brand-api/overview",
+              "docs/brand-api/quotas-and-usage",
+              "docs/brand-api/overage-billing",
+              "docs/brand-api/performance",
+              "docs/brand-api/security"
+            ]
+          },
+          {
+            "group": "Logo API",
+            "pages": [
+              "docs/logo-api/overview",
+              "docs/logo-api/parameters",
+              "docs/logo-api/guidelines",
+              "docs/logo-api/rate-limits",
+              "docs/logo-api/best-practices"
+            ]
+          },
+          {
+            "group": "Webhooks",
+            "pages": [
+              "docs/webhooks/overview",
+              "docs/webhooks/setup",
+              "docs/webhooks/delivery-behaviors",
+              "docs/webhooks/best-practices",
+              "docs/webhooks/event-types"
+            ]
+          },
+          {
+            "group": "Migrations",
+            "pages": [
+              "docs/migrations/migrate-from-clearbit-logo-api"
+            ]
+          },
+          {
+            "group": "SDKs",
+            "pages": [
+              "docs/sdks/javascript"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "docs/support/getting-help",
+              "docs/support/security-soc2",
+              "docs/support/faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Guides & Recipes",
+            "pages": [
+              "docs/guides/overview",
+              "docs/guides/customize-logo-api-fallback",
+              "docs/guides/query-brand-api-logos",
+              "docs/guides/subscribe-to-webhook-updates"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "API Reference",
+            "pages": [
+              "docs/reference/brand-api",
+              "docs/reference/brand-api-domain",
+              "docs/reference/brand-api-ticker",
+              "docs/reference/brand-api-isin",
+              "docs/reference/brand-api-crypto"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "GitHub",
+          "href": "https://github.com/brandapi",
+          "icon": "github"
+        },
+        {
+          "anchor": "Gmail",
+          "href": "https://mail.google.com/",
+          "icon": "mail"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/docs/logo.png",
+    "dark": "/docs/logo.png",
+    "href": "https://brandapi.com"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:hello@devshineteam.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Get API Key",
+      "href": "https://brandapi.com/dashboard"
+    }
+  },
+  "footer": {
+    "socials": {
+      "website": "https://mail.google.com/",
+      "github": "https://github.com/brandapi"
+    }
+  }
+}
