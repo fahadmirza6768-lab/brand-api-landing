@@ -1,0 +1,81 @@
+---
+title: "Performance & Caching"
+description: "Learn how BrandsAPI delivers fast API responses and how you can optimize your integration for better performance."
+---
+
+BrandsAPI is built for scale, speed, and reliable brand data delivery. Our infrastructure is optimized to provide global brand data with sub-100ms latency, helping your applications stay fast and responsive.
+
+For performance-related questions or custom requirements, contact us at hello@devshineteam.com.
+
+## Global CDN
+
+BrandsAPI uses a global Content Delivery Network, CDN, to serve brand assets from edge locations closer to your users.
+This means whether your users are in New York, London, Tokyo, or anywhere else, brand assets can be delivered from the nearest available server for faster loading.
+
+- **Average Latency**: 94ms
+- **Uptime**: 99.99%
+- **Edge Locations**: 200+ worldwide
+
+## Caching Strategy
+
+To maintain fast response times, BrandsAPI uses a multi-layered caching strategy for brand assets and API responses.
+
+### 1. Browser Caching
+
+BrandsAPI sets appropriate Cache-Control headers on static brand assets, such as logos and icons.
+This allows browsers to cache assets locally, reducing repeat requests and improving load times for returning users.
+
+### 2. Edge Caching
+
+Frequently requested brand data is cached at the edge for up to 24 hours.
+This reduces load on the primary database and helps deliver faster responses for popular brands.
+
+### 3. Application Caching
+
+For Enterprise customers, BrandsAPI supports customizable TTL, Time To Live, settings for API responses.
+This allows your team to control how long brand data should be cached inside your own application or infrastructure.
+
+## Optimization Tips
+
+To get the best performance from BrandsAPI, follow these integration tips.
+
+### Use the Image CDN
+
+Instead of downloading and re-hosting logos, use BrandsAPI CDN links directly.
+BrandsAPI handles image resizing, formatting, and delivery, helping you reduce storage needs and improve asset performance.
+
+### Use Batch Requests
+
+If you need brand data for multiple companies, use batch endpoints where available.
+Batch requests can reduce round-trip time and improve performance when working with large brand datasets.
+
+Batch endpoints are available on Enterprise plans.
+
+### Use Pre-Fetching
+
+For important UI interactions, consider pre-fetching brand data before the user fully opens a page or section.
+For example, you can pre-fetch brand data when a user hovers over a company link, search result, or profile preview.
+This helps your interface feel faster and more responsive.
+
+## Benchmarks
+
+BrandsAPI delivers consistent performance across different identifier types.
+
+| Identifier Type | Average Response Time |
+| :--- | :--- |
+| Domain | 88ms |
+| Ticker | 92ms |
+| ISIN | 95ms |
+| Crypto | 91ms |
+
+## Ready to Experience the Speed?
+
+Start using BrandsAPI today and deliver fast, reliable brand data inside your application.
+For Enterprise performance needs, custom caching, or higher-volume integrations, contact hello@devshineteam.com.
+
+
+
+
+
+
+

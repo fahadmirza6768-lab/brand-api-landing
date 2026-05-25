@@ -1,0 +1,233 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  color-scheme: light;
+
+  /* Font Families */
+  --font-geist: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-geist-mono: "Geist Mono", "Menlo", "Monaco", monospace;
+  --font-size: 16px;
+  --radius: 0.5rem;
+
+  /* Brand-compatible surface tokens */
+  --bg-page: #f7f8fb;
+  --bg-surface-1: #ffffff;
+  --bg-surface-2: #eef2f7;
+
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --border-interactive: rgba(15, 23, 42, 0.18);
+
+  --text-100: #0f172a;
+  --text-70: #475569;
+  --text-40: #94a3b8;
+
+  --accent-volt: #4d7c0f;
+  --status-green: #15803d;
+  --syntax-blue: #2563eb;
+  --syntax-string: #15803d;
+
+  /* Semantic design tokens */
+  --background: var(--bg-page);
+  --foreground: var(--text-100);
+  --card: var(--bg-surface-1);
+  --card-foreground: var(--text-100);
+  --popover: var(--bg-surface-1);
+  --popover-foreground: var(--text-100);
+  --primary: var(--accent-volt);
+  --primary-foreground: #f8fafc;
+  --secondary: #e2e8f0;
+  --secondary-foreground: #0f172a;
+  --muted: #eef2f7;
+  --muted-foreground: #64748b;
+  --accent: #e8f4d6;
+  --accent-foreground: #28440a;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: var(--border-subtle);
+  --input: rgba(15, 23, 42, 0.16);
+  --input-background: #ffffff;
+  --ring: var(--accent-volt);
+  --overlay: rgba(15, 23, 42, 0.45);
+  --surface-hover: rgba(15, 23, 42, 0.05);
+  --surface-active: rgba(15, 23, 42, 0.08);
+  --shadow-color: rgba(15, 23, 42, 0.12);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --bg-page: #06080d;
+  --bg-surface-1: #0c0f16;
+  --bg-surface-2: #11151e;
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-interactive: rgba(255, 255, 255, 0.14);
+
+  --text-100: #eceef2;
+  --text-70: #8b91a0;
+  --text-40: #454c5c;
+
+  --accent-volt: #c8ff57;
+  --status-green: #22c55e;
+  --syntax-blue: #60a5fa;
+  --syntax-string: #86efac;
+
+  --background: var(--bg-page);
+  --foreground: var(--text-100);
+  --card: var(--bg-surface-1);
+  --card-foreground: var(--text-100);
+  --popover: var(--bg-surface-2);
+  --popover-foreground: var(--text-100);
+  --primary: var(--accent-volt);
+  --primary-foreground: var(--bg-page);
+  --secondary: #151a24;
+  --secondary-foreground: var(--text-100);
+  --muted: #151a24;
+  --muted-foreground: var(--text-70);
+  --accent: rgba(200, 255, 87, 0.12);
+  --accent-foreground: var(--text-100);
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: var(--border-subtle);
+  --input: rgba(255, 255, 255, 0.14);
+  --input-background: var(--bg-surface-1);
+  --ring: var(--accent-volt);
+  --overlay: rgba(0, 0, 0, 0.55);
+  --surface-hover: rgba(255, 255, 255, 0.04);
+  --surface-active: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.35);
+}
+
+@theme inline {
+  --color-bg-page: var(--bg-page);
+  --color-bg-surface-1: var(--bg-surface-1);
+  --color-bg-surface-2: var(--bg-surface-2);
+
+  --color-border-subtle: var(--border-subtle);
+  --color-border-interactive: var(--border-interactive);
+
+  --color-text-100: var(--text-100);
+  --color-text-70: var(--text-70);
+  --color-text-40: var(--text-40);
+
+  --color-accent-volt: var(--accent-volt);
+  --color-status-green: var(--status-green);
+  --color-syntax-blue: var(--syntax-blue);
+  --color-syntax-string: var(--syntax-string);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+  --color-surface-hover: var(--surface-hover);
+  --color-surface-active: var(--surface-active);
+  --color-shadow-color: var(--shadow-color);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-geist);
+    font-weight: 400;
+    min-width: 320px;
+  }
+
+  html {
+    background-color: var(--background);
+    max-width: 100%;
+    font-size: var(--font-size);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img,
+  video,
+  canvas,
+  svg {
+    max-width: 100%;
+  }
+
+  pre {
+    max-width: 100%;
+  }
+}
+
+@layer utilities {
+  .theme-surface {
+    @apply border border-border bg-card text-card-foreground;
+  }
+
+  .theme-surface-muted {
+    @apply border border-border bg-muted text-foreground;
+  }
+}
+
+@keyframes brandApiLogoMarquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 0.5rem));
+  }
+}
+
+.brand-api-logo-track {
+  will-change: transform;
+}
+
+@keyframes brandApiPaletteSwap {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.brand-api-palette-preview {
+  animation: brandApiPaletteSwap 520ms ease both;
+}
+
+.brand-api-hidden-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.brand-api-hidden-scrollbar::-webkit-scrollbar {
+  display: none;
+}

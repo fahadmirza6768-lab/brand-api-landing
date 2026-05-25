@@ -1,0 +1,48 @@
+---
+title: "Introduction"
+description: "Base URL and Authentication for the BrandsAPI REST API."
+---
+
+## Base URL
+
+All API requests should be made to the following base URL:
+
+```bash
+https://api.brandsapi.com/v1
+```
+
+## Authentication
+
+BrandsAPI uses API keys to authenticate requests. You can view and manage your API keys in the [Dashboard](https://brandsapi.com/dashboard).
+
+Authentication is handled via the `Authorization` header using the `Bearer` scheme.
+
+```bash
+Authorization: Bearer <your_api_key>
+```
+
+<Note>
+  Keep your API key secret! Do not share it in client-side code or public repositories.
+</Note>
+
+## Response Format
+
+All responses are returned in JSON format. Successful requests will return a `200 OK` status code.
+
+### Error Codes
+
+| Status Code | Meaning |
+| ----------- | ------- |
+| 200         | Success |
+| 401         | Unauthorized - Invalid or missing API key |
+| 404         | Not Found - Brand data not available for this domain |
+| 429         | Too Many Requests - Rate limit exceeded |
+| 500         | Internal Server Error |
+
+## Rate Limits
+
+Free tier users are limited to 100 requests per month. Pro users enjoy higher limits starting at 10,000 requests per month.
+
+
+
+

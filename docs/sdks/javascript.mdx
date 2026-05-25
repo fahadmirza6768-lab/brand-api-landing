@@ -1,0 +1,69 @@
+---
+title: "JavaScript SDK"
+description: "Build faster with the official BrandsAPI JavaScript/TypeScript SDK."
+---
+
+## Installation
+
+Install the SDK using your favorite package manager:
+
+<CodeGroup>
+
+```bash npm
+npm install brandsapi-sdk
+```
+
+```bash yarn
+yarn add brandsapi-sdk
+```
+
+```bash pnpm
+pnpm add brandsapi-sdk
+```
+
+</CodeGroup>
+
+## Initialization
+
+Import and initialize the client with your API key.
+
+```typescript
+import { BrandsAPI } from 'brandsapi-sdk';
+
+const brandsapi = new BrandsAPI('YOUR_API_KEY');
+```
+
+## Methods
+
+### `getBrand(domain: string)`
+
+Fetches all brand data for the given domain.
+
+```typescript
+const brand = await brandsapi.getBrand('linear.app');
+```
+
+### `getLogo(domain: string, options?: LogoOptions)`
+
+Helper method to get just the logo URL.
+
+```typescript
+const logoUrl = await brandsapi.getLogo('openai.com', {
+  theme: 'dark',
+  format: 'svg'
+});
+```
+
+## TypeScript Support
+
+The SDK is written in TypeScript and provides full type definitions for all brand data attributes.
+
+```typescript
+import { BrandData } from 'brandsapi-sdk';
+
+const brand: BrandData = await brandsapi.getBrand('apple.com');
+```
+
+
+
+

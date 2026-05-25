@@ -1,0 +1,85 @@
+---
+title: "Get Brand Data"
+api: "GET https://api.brandsapi.com/v1/brand/{domain}"
+description: "Retrieve logos, colors, fonts, and metadata for a specific domain."
+---
+
+### Path Parameters
+
+<ParamField path="domain" type="string" required>
+  The domain name of the brand you want to fetch (e.g., `stripe.com`).
+</ParamField>
+
+### Response
+
+<ResponseField name="name" type="string">
+  The legal name of the brand.
+</ResponseField>
+
+<ResponseField name="domain" type="string">
+  The primary domain associated with the brand.
+</ResponseField>
+
+<ResponseField name="logos" type="array">
+  An array of logo objects.
+  <Expandable title="Logo Object">
+    <ResponseField name="type" type="string">
+      Type of logo (e.g., `logo`, `icon`).
+    </ResponseField>
+    <ResponseField name="theme" type="string">
+      The theme variant (`light`, `dark`).
+    </ResponseField>
+    <ResponseField name="formats" type="array">
+      Available file formats (`svg`, `png`).
+    </ResponseField>
+  </Expandable>
+</ResponseField>
+
+<ResponseField name="colors" type="array">
+  An array of brand colors.
+  <Expandable title="Color Object">
+    <ResponseField name="hex" type="string">
+      Hexadecimal color code.
+    </ResponseField>
+    <ResponseField name="type" type="string">
+      Role of the color (`brand`, `dark`, `light`).
+    </ResponseField>
+  </Expandable>
+</ResponseField>
+
+<ResponseExample>
+
+```json Response
+{
+  "name": "Stripe",
+  "domain": "stripe.com",
+  "logos": [
+    {
+      "type": "logo",
+      "theme": "dark",
+      "formats": [
+        { "src": "https://assets.brandsapi.com/stripe/logo_dark.svg", "format": "svg" }
+      ]
+    },
+    {
+      "type": "logo",
+      "theme": "light",
+      "formats": [
+        { "src": "https://assets.brandsapi.com/stripe/logo_light.svg", "format": "svg" }
+      ]
+    }
+  ],
+  "colors": [
+    { "hex": "#635BFF", "type": "brand", "brightness": 128 },
+    { "hex": "#0A2540", "type": "dark" }
+  ],
+  "fonts": ["Camphor", "Open Sans"],
+  "claimed": true
+}
+```
+
+</ResponseExample>
+
+
+
+
